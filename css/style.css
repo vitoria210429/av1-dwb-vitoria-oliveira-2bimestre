@@ -1,0 +1,96 @@
+body {
+  background-color: #0f172a;
+  color: white;
+}
+
+.card {
+  margin: 10px;
+  background-color: #1e293b;
+  color: white;
+}
+
+.card img {
+  height: 300px;
+  object-fit: cover;
+}/* FUNDO ANIMADO */
+body {
+  background: linear-gradient(-45deg, #0f172a, #1e293b, #020617, #0f172a);
+  background-size: 400% 400%;
+  animation: gradient 10s ease infinite;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+/* ANIMAÇÃO DO FUNDO */
+@keyframes gradient {
+  0% { background-position: 0% }
+  50% { background-position: 100% }
+  100% { background-position: 0% }
+}
+
+/* CARDS COM EFEITO VIDRO */
+.card {
+  margin: 15px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  transition: 0.3s;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* HOVER NOS CARDS */
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #00f0ff;
+}
+
+/* IMAGEM */
+.card img {
+  height: 300px;
+  object-fit: cover;
+  border-radius: 15px 15px 0 0;
+}
+
+/* BOTÃO NEON */
+.btn-primary {
+  background: #00f0ff;
+  border: none;
+  color: black;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background: #00c3ff;
+  box-shadow: 0 0 10px #00f0ff;
+}
+
+/* TÍTULO */
+h1 {
+  font-weight: bold;
+  text-shadow: 0 0 10px #00f0ff;
+}
+
+/* TEXTO */
+.card-body p {
+  font-size: 14px;
+}.card img {
+  height: 350px;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}.card {
+  overflow: hidden;
+}
+
+.card img {
+  height: 300px;
+  width: 100%;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+.card:hover img {
+  transform: scale(1.1);
+  filter: brightness(1.2);
+}
